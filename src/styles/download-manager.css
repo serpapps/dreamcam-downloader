@@ -1,0 +1,11 @@
+﻿/* Basic stylesheet for DREAMCAM Download Manager */
+#DREAMCAM-download-manager {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#DREAMCAM-download-manager .cancel-download-btn:hover {
+  background-color: var(--bg-darker);
+}
+#downloads-container {
+  scrollbar-width: thin;
+}
+
